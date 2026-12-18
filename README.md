@@ -11,6 +11,14 @@ Open to internship opportunities in digital IC design, FPGA and physical design.
 
 ## Featured work
 
+### [1D-CNN Accelerator ASIC — RTL to GDSII with OpenROAD](https://github.com/nghia226/cnn-accel-asic-flow)
+
+Complete physical design of a 20-lane 1D-CNN inference accelerator with an AXI4-Lite interface and 4 hard SRAM macros (`fakeram45_1024x32`) on FreePDK45 / Nangate45: synthesis, macro floorplanning, placement, CTS, routing and RCX signoff. **515,343 standard cells + 4 macros (1.22M total instances), 1.085 mm² at 41.6 % utilization, 77.7 mW, fmax 158 MHz, 0 setup/hold violations, 0 DRC, 0 antenna**, post-CTS logic equivalence passed.
+
+[Repository](https://github.com/nghia226/cnn-accel-asic-flow) · [Results](https://github.com/nghia226/cnn-accel-asic-flow/blob/main/docs/results.md) · [Flow walkthrough](https://github.com/nghia226/cnn-accel-asic-flow/blob/main/docs/flow.md)
+
+<img src="https://raw.githubusercontent.com/nghia226/cnn-accel-asic-flow/main/images/layout_full.webp" width="480" alt="Routed 1D-CNN accelerator layout with power grid and 4 SRAM macros">
+
 ### [UART ASIC — RTL to GDSII with OpenROAD](https://github.com/nghia226/uart-asic-flow)
 
 Complete physical design of an 8N1 UART on FreePDK45 / Nangate45: synthesis, floorplan, placement, CTS, routing and signoff. **590 standard cells, 999 µm² at 42.8 % utilization, 64 µW, fmax 411 MHz, 0 setup/hold violations, 0 DRC, 0 antenna**, logic equivalence passed.
